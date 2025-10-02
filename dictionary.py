@@ -10,6 +10,7 @@ capitals = {"USA": "Washington D.C.",
 # print(help(capitals))
 print(capitals.get("Japan"))
 print(capitals.get("USA"))
+print(f"this also shows USA {capitals["USA"]}")
 if capitals.get("Russia"):
     print("That capital exists")
 else:
@@ -17,7 +18,7 @@ else:
 
 capitals.update({"Germany": "Berlin"})
 print(capitals)
-capitals.update({"USA": "Detroit"})
+capitals["Nepal"]="Kathmundu"
 print(capitals)
 capitals.pop("China")
 print(capitals)
@@ -36,4 +37,18 @@ for value in capitals.values():
 items = capitals.items()
 for key, value in capitals.items():
    print(f"{key}: {value}")
+
+#deleting a dictonary
+alien_0 = {'color': 'green', 'points': 5}
+print(alien_0)
+del alien_0['points']
+print(alien_0)
+
+#Looping through all the keys
+favorite_languages = {
+'jen': 'python',
+'sarah': 'c',
+'edward': 'ruby',
+'phil': 'python',
+}
 
